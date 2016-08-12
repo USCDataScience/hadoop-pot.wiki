@@ -2,7 +2,13 @@
 
 ### Command to run OTS   
 **Input** - /user/pts/output/OpticalAndGradientTimeSeriesInput   
-(Input has a file original_videos.txt which contains path to all the video files)   
+(Input has a file original_videos.txt which contains path to all the video files)
+Sample Input -  
+```
+/Path/to/example/videos/badvideo.mp4
+/Path/to/example/videos/goodvideo.mp4
+/Path/to/example/videos/movie2.mp4
+```   
 **Output** - /user/pts/output/OTSOutput   
 (of.txt files for each video)
 ```
@@ -13,6 +19,12 @@ hadoop jar /mnt/pooled_time_series/target/pooled-time-series-1.0-SNAPSHOT-jar-wi
 ### Command to run GTS   
 **Input** - /user/pts/output/OpticalAndGradientTimeSeriesInput   
 (Input has a file original_videos.txt which contains path to all the video files)   
+Sample Input -  
+```
+/Path/to/example/videos/badvideo.mp4
+/Path/to/example/videos/goodvideo.mp4
+/Path/to/example/videos/movie2.mp4
+```   
 **Output** - /user/pts/output/GTSOutput   
 (hog.txt files for each video)
 ```
@@ -25,6 +37,12 @@ hadoop jar /mnt/pooled_time_series/target/pooled-time-series-1.0-SNAPSHOT-jar-wi
 ### Command to run MeanChiSquareDistanceCalcs
 **Input** - /user/pts/output/MeanChiSquareAndSimilarityInput   
 (Input contains file videos.txt which have a pair of video file path on each line)    
+Sample input - 
+```
+/Path/to/badvideo.mp4,/Path/to/badvideo.mp4
+/Path/to/badvideo.mp4,/Path/to/goodvideo.mp4
+/Path/to/goodvideo.mp4,/Path/to/goodvideo.mp4
+```
 **Output** - /user/pts/output/MeanChiSquaredCalcOutput    
 (mean_dist.txt)
 ```
@@ -35,6 +53,12 @@ hadoop jar target/pooled-time-series-1.0-SNAPSHOT-jar-with-dependencies.jar org.
 ### Individual command to run SimilarityCalculation
 **Input 1** - /user/pts/output/MeanChiSquareAndSimilarityInput   
 (Input 1 contains file videos.txt which have a pair of video file path on each line)   
+Sample input - 
+```
+/Path/to/badvideo.mp4,/Path/to/badvideo.mp4
+/Path/to/badvideo.mp4,/Path/to/goodvideo.mp4
+/Path/to/goodvideo.mp4,/Path/to/goodvideo.mp4
+```
 **Input 2** - /user/pts/output/mean_dists.txt    
 (Input 2 is merged output of MeanChiSquaredCalcOutput this is referenced in SimilarityCalculation mapper jobs)    
 **Output** - /user/pts/output/SimilarityCalc/    
