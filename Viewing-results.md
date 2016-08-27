@@ -28,5 +28,5 @@ Sample heatmap using [similarity_heatmap.py](https://github.com/USCDataScience/h
 
 ### Using D3
 
-If you want to see D3 heatmap you can copy similarity matrix to [d3/data/formatted_similarity_calc.csv](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/data/formatted_similarity_calc.csv) and open [d3/index.html](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/index.html) in any browser. You will have server through a HTTP server for testing purpose python SimpleHTTPServer works well.
+If you want to see D3 heatmap you can copy similarity matrix to [d3/data/formatted_similarity_calc.csv](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/data/formatted_similarity_calc.csv) and open [d3/index.html](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/index.html) in any browser. You will have serve it through a HTTP server. For testing purpose python SimpleHTTPServer works well.
 
