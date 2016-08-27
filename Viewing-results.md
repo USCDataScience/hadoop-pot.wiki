@@ -13,7 +13,10 @@ java -cp target/pooled-time-series-1.0-SNAPSHOT-jar-with-dependencies.jar org.po
 
 ### Generating heatmap image
 
-After this you can use [similarity_heatmap.py](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/src/main/bin/similarity_heatmap.py) to generate a heatmap image. It requires numpy and pylab python libraries.
+After this you can use [similarity_heatmap.py](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/src/main/bin/similarity_heatmap.py) to generate a heatmap image. It requires numpy and pylab python libraries and take below arguments -<br/>
+
+argument 1 - path to formatted similarity 2D matrix csv file<br/>
+argument 2 - number of videos<br/>
 
 Sample command-
 ```
@@ -25,5 +28,5 @@ Sample heatmap using [similarity_heatmap.py](https://github.com/USCDataScience/h
 
 ### Using D3
 
-If you want to see D3 heatmap you can copy similarity matrix to [d3/data](https://github.com/USCDataScience/hadoop-pot/tree/e6a614be7902476b9aea739305265672d5a02a5b/d3/data) and open [d3/index.html](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/index.html) in any browser
+If you want to see D3 heatmap you can copy similarity matrix to [d3/data/formatted_similarity_calc.csv](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/data/formatted_similarity_calc.csv) and open [d3/index.html](https://github.com/USCDataScience/hadoop-pot/blob/e6a614be7902476b9aea739305265672d5a02a5b/d3/index.html) in any browser
 
