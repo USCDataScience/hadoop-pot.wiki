@@ -1,0 +1,3 @@
+You need to have opencv installed on all nodes. If you are not able to load libraries through hadoop as a fallback you can also pass your path [at this line of code](https://github.com/USCDataScience/hadoop-pot/blob/7a384ba142dcd48988c2eb1123cacaffece94b5e/src/main/java/org/pooledtimeseries/util/PoTUtil.java#L26)
+
+For video processing we use ffmpeg but you can use any library that's known to work with openCV
