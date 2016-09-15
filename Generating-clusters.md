@@ -1,0 +1,1 @@
+You can generate clusters using [similarity_cluster.py](https://github.com/USCDataScience/hadoop-pot/blob/master/visualization/py/similarity_cluster.py)
