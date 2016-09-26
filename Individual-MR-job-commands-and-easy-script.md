@@ -74,3 +74,10 @@ Example output from the similarity calculation looks something like the below:
 /Path/to/badvideo.mp4,/Path/to/goodvideo.mp4    0.0326700669930306
 /Path/to/goodvideo.mp4,/Path/to/goodvideo.mp4   1.0
 ```
+
+## Easy Script
+All above commands can be executed in one go through easy script `pooled-time-series-hadoop`. 
+```
+cd $HOME/hadoop-pot #project home directory
+pooled-time-series-hadoop `pwd` /full/path/to/example_videos_dir
+```
