@@ -79,5 +79,5 @@ Example output from the similarity calculation looks something like the below:
 All above commands can be executed in one go through easy script `pooled-time-series-hadoop`. 
 ```
 cd $HOME/hadoop-pot #project home directory
-pooled-time-series-hadoop `pwd` /full/path/to/example_videos_dir
+./src/main/bin/pooled-time-series-hadoop `pwd` /full/path/to/example_videos_dir  #You can also use an alias but keep same home dir
 ```
