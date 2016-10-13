@@ -10,4 +10,7 @@ Change version of `/usr/local/Library/Taps/homebrew-science/opencv.rb` to `0fb19
 Or if this does not works manually change `/usr/local/Library/Taps/homebrew-science/opencv.rb` to -
 [https://github.com/Homebrew/homebrew-science/blob/0fb1904ff081216aa2e4023efff1ed800397e60c/opencv.rb](https://github.com/Homebrew/homebrew-science/blob/0fb1904ff081216aa2e4023efff1ed800397e60c/opencv.rb)
    
+Lastly `brew install opencv --with-java` will install opencv with java 
+
+
 You can also try installing the updated versions of opencv and update version of opencv [here](https://github.com/USCDataScience/hadoop-pot/blob/223afcb261f40961123aa65463f179eee20ca000/hadoop-pot-video/pom.xml#L13) in pom.xml
